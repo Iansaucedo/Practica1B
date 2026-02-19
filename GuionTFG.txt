@@ -1,4 +1,4 @@
 Capítulo 1. Introducción
 Capítulo 2. Requisitos
-Capítulo 3. Arquitectura
+Capítulo 3. Diseño.txt
 Capítulo 4. Conclusiones
